@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Souad Mahmoud | Business Analytics</title>
+  <meta name="description" content="Portfolio of Souad Mahmoud, a Business Analytics student at The George Washington University focused on business strategy, artificial intelligence, and data analytics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add("js-enabled");</script>
+  <style>
+    :root {
+      --blue-gray: #AEBABC;
+      --mist-blue: #B2C9D6;
+      --ink-blue: #214E70;
+      --taupe: #918A7F;
+      --oatmeal: #D8D1C5;
+      --ivory: #F7F4EE;
+      --navy: #17212B;
+      --nav-h: 4.5rem;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--nav-h);
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      background: var(--ivory);
+      color: var(--navy);
+      line-height: 1.7;
+      font-weight: 400;
+      font-size: 1.05rem;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 3rem));
+      margin-inline: auto;
+    }
+
+    .eyebrow {
+      font-family: "DM Sans", sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      font-weight: 500;
+    }
+
+    h1, h2, h3 {
+      font-family: "Playfair Display", serif;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: clamp(2.1rem, 4vw, 3.15rem);
+      margin: 0.55rem 0 1.4rem;
+    }
+
+    .rule {
+      width: 3.25rem;
+      height: 1px;
+      background: var(--taupe);
+      border: 0;
+      margin: 1.1rem 0 1.4rem;
+    }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      background: rgba(247, 244, 238, 0.88);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(23, 33, 43, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(1120px, calc(100% - 3rem));
+      margin-inline: auto;
+    }
+
+    .logo {
+      font-family: "Playfair Display", serif;
+      font-size: 1.2rem;
+      font-style: italic;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .nav-links a {
+      color: var(--navy);
+      position: relative;
+      padding-bottom: 0.2rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: var(--taupe);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a:focus-visible::after {
+      width: 100%;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      cursor: pointer;
+      width: 2.4rem;
+      height: 2.4rem;
+    }
+
+    .menu-btn span,
+    .menu-btn span::before,
+    .menu-btn span::after {
+      display: block;
+      width: 1.35rem;
+      height: 1px;
+      background: var(--navy);
+      position: relative;
+    }
+
+    .menu-btn span::before,
+    .menu-btn span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+
+    .menu-btn span::before { top: -6px; }
+    .menu-btn span::after { top: 6px; }
+
+    /* Sections */
+    section {
+      padding: 5.5rem 0;
+    }
+
+    .section-alt {
+      background: #efeae2;
+    }
+
+    .section-head {
+      max-width: 36rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .muted {
+      color: rgba(23, 33, 43, 0.78);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .about-grid p + p {
+      margin-top: 1.15rem;
+    }
+
+    .meta-list {
+      list-style: none;
+      border-top: 1px solid var(--oatmeal);
+    }
+
+    .meta-list li {
+      display: grid;
+      grid-template-columns: 7.5rem 1fr;
+      gap: 1rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--oatmeal);
+      font-size: 0.95rem;
+    }
+
+    .meta-list span {
+      color: var(--taupe);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      padding-top: 0.28rem;
+    }
+
+    /* Experience */
+    .timeline {
+      display: grid;
+      gap: 0;
+    }
+
+    .role {
+      display: grid;
+      grid-template-columns: 10rem 1fr;
+      gap: 2rem;
+      padding: 1.75rem 0;
+      border-top: 1px solid var(--oatmeal);
+    }
+
+    .role:last-child {
+      border-bottom: 1px solid var(--oatmeal);
+    }
+
+    .role h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .org {
+      color: var(--taupe);
+      font-size: 0.95rem;
+    }
+
+    .index {
+      font-family: "Playfair Display", serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--blue-gray);
+    }
+
+    /* Project cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--ivory);
+      border: 1px solid rgba(145, 138, 127, 0.35);
+      padding: 1.7rem 1.6rem 1.5rem;
+      min-height: 11.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--navy);
+      box-shadow: 0 18px 40px rgba(23, 33, 43, 0.06);
+    }
+
+    .card-num {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--taupe);
+    }
+
+    .card h3 {
+      font-size: 1.45rem;
+      margin: 0.85rem 0 0.7rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: rgba(23, 33, 43, 0.78);
+    }
+
+    .section-navy {
+      background: var(--navy);
+      color: var(--ivory);
+    }
+
+    .section-navy .eyebrow,
+    .section-navy .muted,
+    .section-navy .card-num,
+    .section-navy .card p {
+      color: var(--oatmeal);
+    }
+
+    .section-navy h2,
+    .section-navy .card h3 {
+      color: var(--ivory);
+    }
+
+    .section-navy .rule {
+      background: var(--blue-gray);
+    }
+
+    .section-navy .card {
+      background: transparent;
+      border-color: rgba(174, 186, 188, 0.28);
+    }
+
+    .section-navy .card:hover {
+      border-color: var(--oatmeal);
+      box-shadow: none;
+    }
+
+    /* Beyond */
+    .interests {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.2rem;
+    }
+
+    .interest {
+      padding: 1.6rem 1.2rem 1.4rem;
+      border-top: 1px solid var(--navy);
+    }
+
+    .interest h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .interest p {
+      font-size: 0.92rem;
+      color: rgba(23, 33, 43, 0.78);
+    }
+
+    /* Contact */
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .contact-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .contact-links a {
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--taupe);
+      padding-bottom: 0.25rem;
+    }
+
+    .contact-links a:hover {
+      border-color: var(--navy);
+    }
+
+    footer {
+      padding: 1.5rem 0 2.2rem;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      border-top: 1px solid var(--oatmeal);
+    }
+
+    /* Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: fadeUp 0.85s ease forwards;
+    }
+
+    .d1 { animation-delay: 0.08s; }
+    .d2 { animation-delay: 0.2s; }
+    .d3 { animation-delay: 0.34s; }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    .inview.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .js-enabled .inview {
+        opacity: 0;
+        transform: translateY(18px);
+        transition: opacity 0.65s ease, transform 0.65s ease;
+      }
+
+      .js-enabled .inview.visible {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2.2rem;
+      }
+
+      .portrait-frame {
+        justify-self: center;
+        width: min(100%, 380px);
+      }
+
+      .role {
+        grid-template-columns: 1fr;
+        gap: 0.45rem;
+      }
+
+      .cards,
+      .interests {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .menu-btn {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: var(--nav-h);
+        right: 0;
+        left: 0;
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        background: var(--ivory);
+        border-bottom: 1px solid var(--oatmeal);
+        padding: 0.6rem 1.5rem 1.1rem;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 0.7rem 0;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .wrap,
+      .nav-inner {
+        width: calc(100% - 2rem);
+      }
+
+      section {
+        padding: 4rem 0;
+      }
+
+      .cards,
+      .interests,
+      .meta-list li {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 2rem;
+      }
+
+      .contact-row {
+        gap: 1.5rem;
+      }
+    }
+    .role .org { color: #655e55; }
+    .responsibilities { margin-top: .7rem; max-width: 73ch; }
+    .cards .card { justify-content: flex-start; }
+    .cards .card:last-child { grid-column: 1 / -1; }
+    .cards .card:last-child div { max-width: 78ch; }
+    .cards .card .methods { margin-top: auto; padding-top: 1.1rem; font-size: .83rem; font-weight: 500; }
+    .skill-block { margin-top: 4rem; }
+    .skill-block h2 { font-size: clamp(2rem,4vw,2.8rem); }
+    .skill-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,23rem),1fr)); gap: 1.5rem 2rem; }
+    .skill-grid > div { border-top: 1px solid var(--taupe); padding-top: 1.1rem; }
+    .skill-grid h3 { margin-bottom: .45rem; font-size:1.4rem; }
+    /* Personalized opening spread */
+    .intro { background:var(--ivory); padding:0; }
+    .nav-links a::after, #analytics .rule { background:var(--ink-blue); }
+    #experience .index, #analytics .card-num { color:var(--ink-blue); }
+    .spread { display:grid; grid-template-columns: 41% 51%; gap:8%; align-items:center; padding-block:clamp(42px,6vh,86px); min-height:calc(100svh - var(--nav-h) - 106px); }
+    .arch { position:relative; width:min(100%, 52vh, 430px); justify-self:center; }
+    .arch img { width:100%; border-radius: 50% 50% 0 0 / 37.5% 37.5% 0 0; }
+    .arch:before { content:"";position:absolute; inset:-12px 12px 12px -12px; border:1px solid #799DB7; border-radius:50% 50% 0 0 / 37.5% 37.5% 0 0; pointer-events:none; }
+    .arch figcaption { font-size:.67rem; letter-spacing:.19em;text-transform:uppercase; margin-top:12px; padding-left:6px; display:flex;align-items:center;gap:12px; }
+    .arch figcaption:after {content:""; height:1px;background:#17212b70;flex:1}
+    .arch:before { bottom:calc(1.3rem + 22px); }
+    .salute { display:flex;align-items:center;gap: .7em; font:italic clamp(1rem,1.6vw,1.3rem) "Playfair Display",Georgia,serif; }
+    .salute b {font:normal 1.12em Arial,sans-serif}
+    .salute i { width:4px;height:4px;border-radius:50%;background:var(--navy);opacity:.6 }
+    .intro h1 {font-size:clamp(4rem,min(7.4vw,11vh),6.7rem);line-height:1.01;letter-spacing:-.045em;margin:1.1rem 0 1.45rem;}
+    .intro h1 em {display:block;font-weight:400;color:inherit}
+    .intro .major {font-size:.73rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;}
+    .story {margin:1rem 0 1.65rem;max-width:48ch;line-height:1.62;font-size:clamp(1rem,1.27vw,1.13rem)}
+    .actions {display:flex;align-items:center;flex-wrap:wrap;gap:1.6rem}
+    .actions a {font-size:.79rem;font-weight:500;letter-spacing:.075em}
+    .actions a:first-child {background:transparent;color:var(--navy);border:1px solid currentColor;padding:.85rem 1.25rem}
+    .actions span {margin-left:.6rem;font-size:1.05em}
+    .actions a:last-child {border-bottom:1px solid currentColor}
+    .actions a:first-child:hover {background:var(--navy);color:var(--ivory)}
+    .spot small, .spot span {color:#B8D8EB}
+    .spot {background:var(--navy);color:var(--ivory)}
+    .spot a {display:flex;align-items:center;gap:2rem;min-height:106px;padding-block:1.2rem}
+    .spot small {font-size:.67rem;letter-spacing:.2em;text-transform:uppercase}
+    .spot strong {font:400 clamp(1.1rem,1.9vw,1.6rem)/1.3 "Playfair Display",Georgia,serif;border-left:1px solid #ffffff55;padding-left:2rem}
+    .spot span {margin-left:auto;font-size:1.6rem;transition:transform .25s}
+    .spot a:hover span {transform:translateX(5px)}
+    #gw-basketball {scroll-margin-top:1.1rem}
+    @media(max-width:900px){
+      .spread {grid-template-columns:40% 53%;gap:7%}
+      .intro h1 {font-size:7.7vw}
+      .spot a {gap:1rem}.spot strong {padding-left:1rem}
+    }
+    @media(max-width:700px){
+      .spread {display:flex;flex-direction:column;align-items:stretch;gap:2rem;padding:2.2rem .45rem 1.5rem}
+      .arch {order:2;width:min(78%,310px);align-self:center}
+      .intro h1 {font-size:clamp(3rem,14vw,5rem)}
+      .intro .major {font-size:.67rem;letter-spacing:.1em}
+      .actions {gap:1.1rem}.actions a {font-size:.73rem}
+      .spot a {display:grid;grid-template-columns:1fr auto;gap:.6rem}
+      .spot strong {padding:0;border:none}.spot span {grid-column:2;grid-row:1/3}
+    }
+    @media(prefers-reduced-motion:reduce){.intro .reveal {animation:none;opacity:1;transform:none}}
+    .nav-links a[aria-current]::after {width:100%}
+    .nav-links a[aria-current] {color:var(--ink-blue);font-weight:600}
+    .nav::after {content:"";position:absolute;bottom:0;left:0;height:3px;width:100%;background:var(--ink-blue);transform:scaleX(var(--read,0));transform-origin:left}
+    footer {background:var(--navy);color:var(--ivory);padding:2rem 0}
+    .end-row,.profiles {display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+    .profiles a:hover {text-decoration:underline;text-underline-offset:5px}
+    .return {border:1px solid var(--mist-blue);padding:.8rem 1.1rem;color:var(--ivory)}
+    .return:hover,.return:focus-visible {background:var(--mist-blue);color:var(--navy)}
+    @media(max-width:900px){
+      .nav-links.open {overflow-y:auto;max-height:calc(100dvh - var(--nav-h))}
+      .nav-links a {display:inline-block}
+      .contact-links {gap:1rem;flex-wrap:wrap}
+    }
+    @media(max-width:620px){
+      .end-row {flex-direction:column;align-items:flex-start}
+      .intro .salute {flex-wrap:wrap}
+      .card,.interest,.role,.skill-grid>div {overflow-wrap:anywhere;min-width:0}
+      .menu-btn {width:44px;height:44px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#top">Souad Mahmoud</a>
+      <button class="menu-btn" aria-controls="sections" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav-links" id="sections">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#ai-projects">AI Projects</a></li>
+        <li><a href="#analytics">Analytics</a></li>
+        <li><a href="#beyond">Beyond</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <section class="intro" aria-label="Introduction">
+      <div class="wrap spread">
+        <figure class="arch reveal">
+          <img src="souad-profile.jpg.webp" width="1086" height="1448" alt="Souad Mahmoud by the Reflecting Pool in Washington, DC" />
+          <figcaption>Washington, D.C.</figcaption>
+        </figure>
+        <div class="reveal d1">
+          <p class="salute"><b lang="ar" dir="rtl">أهلاً</b><i></i><span lang="fr">Bonjour</span><i></i>Hello<i></i><span lang="es">Hola</span></p>
+          <h1>Souad <em>Mahmoud</em></h1>
+          <p class="major">Business Analytics &nbsp; / &nbsp; George Washington University</p>
+          <p class="story">I’m a Chadian student studying business analytics and economics in Washington, DC. At Chad Petroleum Company, I helped finance and procurement teams make sense of their data. At GW, I use game data to answer questions I have as a basketball fan.</p>
+          <div class="actions"><a href="#analytics">Explore my work <span aria-hidden="true">↓</span></a><a href="#ai-projects">Generative AI <span aria-hidden="true">↘</span></a></div>
+        </div>
+      </div>
+      <div class="spot"><a class="wrap" href="#gw-basketball"><small>Featured project</small><strong>How much does a halftime lead matter for GW men’s basketball?</strong><span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <section class="section-alt" id="about">
+      <div class="wrap about-grid inview">
+        <div>
+          <p class="eyebrow">01 — Profile</p>
+          <h2>About Me</h2>
+          <hr class="rule" />
+          <ul class="meta-list">
+            <li><span>Degree</span> Bachelor of Science in Business Analytics</li>
+            <li><span>Minor</span> Economics</li>
+            <li><span>University</span> The George Washington University</li>
+            <li><span>Focus</span> Business strategy, artificial intelligence, and data analytics</li>
+          </ul>
+        </div>
+        <div>
+          <p class="muted">I am a senior at George Washington University pursuing a Bachelor of Science in Business Analytics with a minor in Economics. My academic and professional interests lie at the intersection of business strategy, artificial intelligence, and data analytics.</p>
+          <p class="muted">I enjoy exploring how technology can help organizations make informed decisions and solve real-world problems. Beyond academics, I am passionate about equestrian sports, basketball, languages, and cultural engagement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head inview">
+          <p class="eyebrow">02 — Professional Path</p>
+          <h2>Experience</h2>
+          <hr class="rule" />
+        </div>
+        <div class="timeline inview">
+          <article class="role">
+            <p class="index">01</p>
+            <div>
+              <h3>Business Analyst Intern</h3>
+              <p class="org">Chad Petroleum Company · Summer 2026</p>
+              <p class="responsibilities">I prepared budget and operating expense data for Power BI and supported the SAP S/4HANA rollout across seven finance and procurement data areas. I built a data dictionary so both teams could use the same definitions for fields such as cost centers and purchase orders.</p>
+            </div>
+          </article>
+          <article class="role">
+            <p class="index">02</p>
+            <div>
+              <h3>Floor Manager</h3>
+              <p class="org">Oak and Fort · Nov 2023 – Jan 2025</p>
+              <p class="responsibilities">I used customer purchasing patterns to guide sales conversations and tracked team performance. After moving into management within six months, I trained and supervised at least seven sales associates.</p>
+            </div>
+          </article>
+          <article class="role">
+            <p class="index">03</p>
+            <div>
+              <h3>Secretary</h3>
+              <p class="org">GW African Student Association · 2026 – Present</p>
+              <p class="responsibilities">I built a QR code check-in system using Google Forms and Sheets for events with 50 to over 120 attendees. It also tracks attendance for our 15-member board and calculates totals automatically.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-navy" id="ai-projects">
+      <div class="wrap">
+        <div class="section-head inview">
+          <p class="eyebrow">03 — ISTM 6227</p>
+          <h2>Generative AI with Business Applications</h2>
+          <hr class="rule" />
+          <p class="muted">Coursework exploring how generative AI can support analysis, research, and decision-making in business contexts.</p>
+        </div>
+        <div class="cards">
+          <article class="card inview">
+            <p class="card-num">Project 01</p>
+            <div>
+              <h3>Prompt Engineering and AI Reliability</h3>
+              <p>I compared advising emails generated with and without examples of my writing. I checked which details I still needed to edit before a student could use the reply.</p>
+            </div>
+            <p class="methods">Zero-shot and few-shot prompting</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Project 02</p>
+            <div>
+              <h3>Retrieval-Augmented Generation</h3>
+              <p>I asked five questions about a company profile. NotebookLM drew on the supplied document, while Gemini without the profile reported revenue for a different company with a similar name.</p>
+            </div>
+            <p class="methods">NotebookLM · Gemini · Citation review</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Project 03</p>
+            <div>
+              <h3>AI Investment Analysis Agent</h3>
+              <p>I built a Dify agent to research companies and tested its response when a news feed failed. The missing data limited what I could conclude about sentiment and performance.</p>
+            </div>
+            <p class="methods">Dify · Financial research</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Project 04</p>
+            <div>
+              <h3>Agentic Financial Workflows</h3>
+              <p>When I changed the input to a workflow step, the model still described Microsoft even though its financial data was missing. I traced the issue by checking how the workflow passed JSON between steps.</p>
+            </div>
+            <p class="methods">Dify · JSON · Workflow testing</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Project 05</p>
+            <div>
+              <h3>Portfolio Event Impact Analyzer</h3>
+              <p>I held the portfolio constant and changed the scenario from a regional conflict to a global financial crisis. The model switched its simulated recommendations for Apple and NVIDIA from hold to sell.</p>
+            </div>
+            <p class="methods">Dify · Scenario analysis</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Project 06</p>
+            <div>
+              <h3>Automated Market Research with Codex and Antigravity</h3>
+              <p>I combined research, risk analysis and PowerPoint generation into one reusable command. I configured scheduled delivery and fixed a timeout setting. A usage limit interrupted the final scheduled test.</p>
+            </div>
+            <p class="methods">Codex CLI · Antigravity CLI · PowerPoint</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Project 07</p>
+            <div>
+              <h3>AI Event Concierge</h3>
+              <p>My team built an assistant that searches 30 fictional vendors by budget, location and event needs. I wrote Python to standardize prices and added a response for requests that no vendor could meet.</p>
+            </div>
+            <p class="methods">Dify · Python · RAG</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt" id="analytics">
+      <div class="wrap">
+        <div class="section-head inview">
+          <p class="eyebrow">04 — Analytics Work</p>
+          <h2>Business Analytics Projects</h2>
+          <hr class="rule" />
+          <p class="muted">I use data to explore questions about customer behavior, housing prices, basketball and more.</p>
+        </div>
+        <div class="cards">
+          <article class="card inview" id="gw-basketball">
+            <p class="card-num">Analytics 01</p>
+            <div>
+              <h3>GW Men’s Basketball Analytics</h3>
+              <p>How much does the halftime score tell us? In the games I reviewed, every GW win came after a halftime lead. I’d like to compare more seasons to see how often the team recovers from a narrow deficit.</p>
+            </div>
+            <p class="methods">Sports analytics · Python · Visualization</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Analytics 02</p>
+            <div>
+              <h3>Fashion Accessory Image Classification</h3>
+              <p>I trained a convolutional neural network to sort luxury accessory photos into six categories. I inspected misclassified images to see where a retail team might need to double-check automated product labels.</p>
+            </div>
+            <p class="methods">Computer vision · CNNs · Error analysis</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Analytics 03</p>
+            <div>
+              <h3>Customer Churn Prediction</h3>
+              <p>Which customers were more likely to leave? In the telecom data I analyzed, churn was 42.7% for month-to-month customers, 11.3% for one-year contracts and 2.8% for two-year contracts. I used those differences to identify groups worth studying for retention efforts.</p>
+            </div>
+            <p class="methods">Predictive analytics · Customer retention</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Analytics 04</p>
+            <div>
+              <h3>Ames Housing Price Prediction</h3>
+              <p>I used 1,460 home sales to study how property features relate to price. I filled missing values, encoded categories and used five-fold cross-validation to tune regression models before evaluating them on the 20% of sales I had set aside.</p>
+            </div>
+            <p class="methods">Regression · Feature engineering · Python</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Analytics 05</p>
+            <div>
+              <h3>NBA Play-by-Play Text Classification</h3>
+              <p>I tested whether the wording of a play could distinguish made shots from misses. I removed explicit clues such as “MISS” and point totals before using TF-IDF and logistic regression, so the model couldn’t simply read the result.</p>
+            </div>
+            <p class="methods">Natural language processing · TF-IDF · Logistic regression</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Analytics 06</p>
+            <div>
+              <h3>Adult Income Classification</h3>
+              <p>I explored how demographic and employment variables relate to income categories in the Adult dataset. The project raised a question for me about how well a pattern in a historical dataset can describe someone’s circumstances today.</p>
+            </div>
+            <p class="methods">Classification · Socioeconomic analysis</p>
+          </article>
+          <article class="card inview">
+            <p class="card-num">Analytics 07</p>
+            <div>
+              <h3>Animal Shelter Data Analysis</h3>
+              <p>I used exploratory analysis and charts to compare patterns in animal shelter records. One question I’d take further is how the mix of animals coming into a shelter affects the outcomes we see.</p>
+            </div>
+            <p class="methods">Exploratory data analysis · Visualization</p>
+          </article>
+        </div>
+        <div class="skill-block inview">
+          <h2>Technical Skills</h2>
+          <hr class="rule" />
+          <div class="skill-grid">
+            <div><h3>Programming</h3><p>Python, R, SQL</p></div>
+            <div><h3>Business intelligence</h3><p>Power BI, Excel Solver, Matplotlib, SAP S/4HANA</p></div>
+            <div><h3>Machine learning</h3><p>Regression, classification, clustering, random forests, neural networks, cross-validation</p></div>
+            <div><h3>Generative AI</h3><p>Dify, retrieval-augmented generation (RAG), AI agents, prompt engineering, workflow automation</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beyond">
+      <div class="wrap">
+        <div class="section-head inview">
+          <p class="eyebrow">05 — Life Beyond Class</p>
+          <h2>Beyond the Numbers</h2>
+          <hr class="rule" />
+          <p class="muted">Outside of coursework, I stay grounded in movement, community, and language — interests that shape how I collaborate and lead.</p>
+        </div>
+        <div class="interests">
+          <article class="interest inview">
+            <h3>Equestrian sports</h3>
+            <p>A long-standing passion for riding and the discipline of equestrian practice.</p>
+          </article>
+          <article class="interest inview">
+            <h3>Basketball</h3>
+            <p>A love of the game, from following competition to studying it through analytics.</p>
+          </article>
+          <article class="interest inview">
+            <h3>Cultural leadership</h3>
+            <p>Engagement in cultural community through the GW African Student Association.</p>
+          </article>
+          <article class="interest inview">
+            <h3>Languages</h3>
+            <p>An ongoing interest in languages and the cultural exchange they make possible.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-alt" id="contact">
+      <div class="wrap contact-row inview">
+        <div>
+          <p class="eyebrow">06 — Correspondence</p>
+          <h2>Contact</h2>
+          <hr class="rule" />
+          <p class="muted">The best ways to reach me are LinkedIn and GitHub.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/souad-mahamoud-59256a242/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/souadma" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap end-row">
+      <span>© <span id="year">2026</span> Souad Mahmoud</span>
+      <div class="profiles">
+        <a href="https://github.com/souadma">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/souad-mahamoud-59256a242/">LinkedIn ↗</a>
+      </div>
+      <a class="return" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.documentElement.classList.add("js-enabled");
+
+    const menuBtn = document.querySelector(".menu-btn");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open menu");
+      });
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const bar = document.querySelector('.nav');
+    const items = Array.from(navLinks.querySelectorAll('a'));
+    const targets = items.map(link => document.querySelector(link.hash));
+    function showPosition() {
+      const max = document.documentElement.scrollHeight - innerHeight;
+      bar.style.setProperty('--read', Math.max(0,Math.min(1,scrollY / Math.max(1,max))));
+      let current = -1;
+      targets.forEach((section,i) => {
+        if (section.getBoundingClientRect().top <= bar.offsetHeight + 50) current = i;
+      });
+      if (scrollY >= max - 2) current = items.length - 1;
+      items.forEach((a,i) => {
+        if (i === current) a.setAttribute('aria-current','location');
+        else a.removeAttribute('aria-current');
+      });
+    }
+    addEventListener('scroll', showPosition, {passive:true});
+    addEventListener('resize', showPosition);
+    addEventListener('load', showPosition);
+    showPosition();
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && navLinks.classList.contains('open')) {
+        menuBtn.click();
+        menuBtn.focus();
+      }
+    });
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.05, rootMargin: "0px 0px -8% 0px" }
+    );
+
+    document.querySelectorAll(".inview").forEach((el) => observer.observe(el));
+    document.querySelectorAll(".cards .inview, .interests .inview").forEach((el, i) => {
+      el.style.transitionDelay = `${(i % 4) * 70}ms`;
+    });
+  </script>
+</body>
+</html>
